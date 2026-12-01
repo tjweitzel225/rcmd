@@ -37,12 +37,13 @@ windowSwitcher:
     keycapColor: adaptive
     keycapStyle: bordered
     searchBarStyle: underlined
-    cornerRadius: 14
+    cornerRadius: 5
     appIconSize: 18
     iconStyle: native
     fontStyle: system
     focusStyle: pill
     rowSeparationStyle: none
+    glassTint: '#D7D7FF16'
   windowSwitcherFeatures: [lastWindow, windows, windowActions, bottomActions]
   windowSwitcherDimFocused: false
   actionKeys: {windowMinimizeKey: minus, windowAssignKey: equal, enableWindowMinimizeAndAssignKeys: true}
@@ -55,7 +56,7 @@ tabCycle:
   tabCycleScope: allWindows
   tabCycleSearchScope: allWindows
   tabCycleInclude: [minimized, hidden]
-  commandTabSwitcher: {left: macos, right: windows}
+  commandTabSwitcher: {left: windows, right: windows}
   disableSystemCommandTabHotkey: false
   commandTabPassThroughApps: [codes.rambo.VirtualBuddy, com.apple.ScreenSharing]
   commandKeySticky: {left: false, right: false}
