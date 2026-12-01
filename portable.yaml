@@ -1,0 +1,110 @@
+# rcmd portable settings: every Mac that reads this file applies the settings in it.
+# Add a key from config.yaml to share it, or remove one to stop sharing it.
+
+triggers:
+  triggerKeys: [rcmd]
+  windowTriggerKeys: [ralt]
+  stageTriggerKeys: [fn]
+  secondTriggerGestures: [doubleTap]
+  enableAssignHotkey: false
+  enableHideOthersHotkey: false
+  assignKeyTriggerKeys: [rcmd, ralt]
+  hideOnFocusTriggerKeys: [rcmd, lshift]
+  alwaysHideOthers: false
+  doubleTapGapMs: 250
+  doubleTapMaxPressMs: 250
+  doubleTapDisabled: false
+
+appSwitcher:
+  showAppSwitcher: true
+  appSwitcherOSDDelay: 0
+  adaptiveFollowupGraceMs: 150
+  appSwitcherFeatures: [lastWindow, runningApps, launchableApps, bottomActions]
+  actionKeys: {hideKey: minus, actionKey: equal, exposeKey: period, enableHideAndActionKeys: true}
+  hideOnlyFocusedAppOnMinus: false
+  appSort: name
+  appSortReverse: false
+
+windowSwitcher:
+  windowSwitcherOSDDelay: 0
+  windowSwitcherAppearance: comfortable
+  osdLook:
+    density: clean
+    backgroundStyle:
+      glass: {opacity: 0}
+    accentColor: system
+    foregroundColor: adaptive
+    keycapColor: adaptive
+    keycapStyle: bordered
+    searchBarStyle: underlined
+    cornerRadius: 14
+    appIconSize: 18
+    iconStyle: native
+    fontStyle: system
+    focusStyle: pill
+    rowSeparationStyle: none
+  windowSwitcherFeatures: [lastWindow, windows, windowActions, bottomActions]
+  windowSwitcherDimFocused: false
+  actionKeys: {windowMinimizeKey: minus, windowAssignKey: equal, enableWindowMinimizeAndAssignKeys: true}
+  minimizeOnlyFocusedWindowOnMinus: true
+
+stageSwitcher: {actionKeys: {stageAssignKey: equal, stageCloseKey: minus, stageRepositionKey: section, stageCloseAction: close}, stageReopenClosedItems: true, showStageSwitcher: true}
+
+tabCycle:
+  enableTabCycle: true
+  tabCycleScope: allWindows
+  tabCycleSearchScope: allWindows
+  tabCycleInclude: [minimized, hidden]
+  commandTabSwitcher: {left: macos, right: windows}
+  disableSystemCommandTabHotkey: false
+  commandTabPassThroughApps: [codes.rambo.VirtualBuddy, com.apple.ScreenSharing]
+  commandKeySticky: {left: false, right: false}
+  commandKeyCycleKey: {left: true, right: true}
+  stickyAppSwitcher: false
+  windowCycleKey: grave
+  enableWindowCycleKey: true
+  windowCycleShowsTiles: true
+
+spaces:
+  spaceMode: multi
+  createMissingSpaces: false
+  osdOnActiveSpaceOnly: false
+  currentSpaceShowsCycledApps: true
+  currentSpaceShowsQueryMatches: true
+  currentSpaceShowsAssignedApps: true
+  enableInstantSpaceSwitching: true
+  instantSpaceSwipe: false
+
+general:
+  whenAlreadyFocusedAction: Expose
+  focusBehaviour: sameSpaceWindow
+  focusBehaviourSingle: allWindows
+  focusBehaviourMulti: sameSpaceWindow
+  focusOnKeyUp: false
+  activationMode: onRelease
+  searchMatchMode: contains
+  searchOptionalPrefixes:
+  - google
+  - microsoft
+  - adobe
+  - apple
+  - amazon
+  - affinity
+  - jetbrains
+  - nvidia
+  - parallels
+  - elgato
+  - logitech
+  - synology
+  - wondershare
+  - the
+  - 4k
+  - 8k
+  - 3d
+  showMenubarAppsInSearch: true
+  showLensItemsInSearch: true
+  lensRowCap: 30
+  lensFetchFavicons: true
+  enableQuickKeys: false
+  enableStickySpaceSearch: true
+  enableAppSearch: true
