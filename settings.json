@@ -1,0 +1,584 @@
+{
+  "triggerKeys" : [
+    4
+  ],
+  "activationMode" : "onRelease",
+  "windowSwitcherOffsetY" : 150,
+  "enableQuickKeys" : false,
+  "appKeyAssignments" : [
+
+  ],
+  "switcherScreenOffsetX" : 0,
+  "appSwitcherOSDDelay" : 0,
+  "leftCommandSticky" : false,
+  "windowSwitcherAppearance" : "comfortable",
+  "disableSystemCommandTabHotkey" : false,
+  "whenAlreadyFocusedAction" : 1,
+  "leftCommandTab" : "windows",
+  "windowSwitcherOffsetX" : 0,
+  "currentSpaceShowsCycledApps" : true,
+  "doubleTapDisabled" : false,
+  "windowKeyPatterns" : [
+
+  ],
+  "enableAppSearch" : true,
+  "lensFetchFavicons" : true,
+  "appSwitcherOSDHeight" : 680,
+  "appSortReverse" : false,
+  "focusBehaviourMulti" : "sameSpaceWindow",
+  "appSpaceRules" : [
+    {
+      "appName" : "Ghostty",
+      "bundleID" : "com.mitchellh.ghostty",
+      "spaceName" : "Coding"
+    },
+    {
+      "appName" : "Google Chrome",
+      "bundleID" : "com.google.Chrome",
+      "spaceName" : "Browser"
+    }
+  ],
+  "windowSwitcherFeatures" : 57,
+  "enableWindowCycleKey" : true,
+  "windowSearchOSDWidth" : 800,
+  "rightCommandTab" : "windows",
+  "rightCommandSticky" : false,
+  "focusBehaviour" : "sameSpaceWindow",
+  "doubleTapMaxPressMs" : 250,
+  "ignoredApps" : [
+
+  ],
+  "editorApp" : "",
+  "stageReopenClosedItems" : true,
+  "stageTriggerKeys" : [
+    12
+  ],
+  "enableAssignHotkey" : false,
+  "enableInstantSpaceSwitching" : true,
+  "windowAssignKey" : "equal",
+  "stageCloseKey" : "minus",
+  "appSwitcherOSDWidth" : 360,
+  "instantSpaceSwipe" : false,
+  "appsWhereRcmdIsPaused" : [
+
+  ],
+  "assignKeyTriggerKeys" : [
+    4,
+    5
+  ],
+  "stageRepositionKey" : "section",
+  "windowCycleKey" : "grave",
+  "windowSearchOSDHeight" : 550,
+  "showAppSwitcher" : true,
+  "focusBehaviourSingle" : "allWindows",
+  "switcherScreenOffsetY" : 0,
+  "stages" : [
+
+  ],
+  "showMenubarAppsInSearch" : true,
+  "windowSwitcherDimFocused" : false,
+  "enableTabCycle" : true,
+  "showLensItemsInSearch" : true,
+  "tabCycleSearchScope" : "allWindows",
+  "appSort" : "name",
+  "rightCommandCycleKey" : true,
+  "searchQueryPins" : {
+
+  },
+  "secondTriggerGestures" : 2,
+  "appSwitcherFeatures" : 39,
+  "searchQueryAppSelections" : {
+    "teas" : {
+      "lastPickedAt" : 814298643,
+      "count" : 3,
+      "bundleID" : "com.microsoft.teams2"
+    },
+    "scre" : {
+      "lastPickedAt" : 816893119,
+      "count" : 86,
+      "bundleID" : "com.apple.ScreenSharing"
+    },
+    "aer" : {
+      "lastPickedAt" : 816969507,
+      "count" : 3,
+      "bundleID" : "bobko.aerospace"
+    },
+    "iger" : {
+      "lastPickedAt" : 811703980,
+      "count" : 1,
+      "bundleID" : "com.apple.GenerativePlaygroundApp"
+    },
+    "rc" : {
+      "lastPickedAt" : 817849811,
+      "count" : 13,
+      "bundleID" : "com.lowtechguys.rcmd"
+    },
+    "setting" : {
+      "lastPickedAt" : 813008204,
+      "count" : 1,
+      "bundleID" : "com.apple.systempreferences"
+    },
+    "chroe" : {
+      "lastPickedAt" : 811875309,
+      "count" : 1,
+      "bundleID" : "com.google.Chrome"
+    },
+    "net" : {
+      "lastPickedAt" : 813074630,
+      "count" : 2,
+      "bundleID" : "com.apple.finder.Open-Network"
+    },
+    "ham" : {
+      "lastPickedAt" : 817828508,
+      "count" : 2,
+      "bundleID" : "org.hammerspoon.Hammerspoon"
+    },
+    "ha" : {
+      "lastPickedAt" : 817828565,
+      "count" : 4,
+      "bundleID" : "org.hammerspoon.Hammerspoon"
+    },
+    "omni" : {
+      "lastPickedAt" : 811114841,
+      "count" : 1,
+      "bundleID" : "com.omnissa.horizon.client.mac"
+    },
+    "word" : {
+      "lastPickedAt" : 813173253,
+      "count" : 3,
+      "bundleID" : "com.microsoft.Word"
+    },
+    "cr" : {
+      "lastPickedAt" : 813181203,
+      "count" : 1,
+      "bundleID" : "com.google.Chrome"
+    },
+    "self" : {
+      "lastPickedAt" : 811702876,
+      "count" : 2,
+      "bundleID" : "com.jamf.selfserviceplus"
+    },
+    "gho" : {
+      "lastPickedAt" : 811175102,
+      "count" : 4,
+      "bundleID" : "com.mitchellh.ghostty"
+    },
+    "tes" : {
+      "lastPickedAt" : 813682637,
+      "count" : 1,
+      "bundleID" : "com.microsoft.teams2"
+    },
+    "shar" : {
+      "lastPickedAt" : 811880468,
+      "count" : 2,
+      "bundleID" : "com.apple.ScreenSharing"
+    },
+    "pp" : {
+      "lastPickedAt" : 811084440,
+      "count" : 9,
+      "bundleID" : "com.microsoft.Powerpoint"
+    },
+    "exce" : {
+      "lastPickedAt" : 814110372,
+      "count" : 6,
+      "bundleID" : "com.microsoft.Excel"
+    },
+    "neto" : {
+      "lastPickedAt" : 813165528,
+      "count" : 1,
+      "bundleID" : "com.apple.finder.Open-Network"
+    },
+    "prev" : {
+      "lastPickedAt" : 812576877,
+      "count" : 4,
+      "bundleID" : "com.apple.Preview"
+    },
+    "team" : {
+      "lastPickedAt" : 815429047,
+      "count" : 5,
+      "bundleID" : "com.microsoft.teams2"
+    },
+    "teams" : {
+      "lastPickedAt" : 816539526,
+      "count" : 4,
+      "bundleID" : "com.microsoft.teams2"
+    },
+    "ql" : {
+      "lastPickedAt" : 816720018,
+      "count" : 4,
+      "bundleID" : "org.sbarex.QLMarkdown"
+    },
+    "sc" : {
+      "lastPickedAt" : 816724526,
+      "count" : 23,
+      "bundleID" : "com.apple.ScreenSharing"
+    },
+    "cc" : {
+      "lastPickedAt" : 814844486,
+      "count" : 1,
+      "bundleID" : "com.apple.clock"
+    },
+    "kara" : {
+      "lastPickedAt" : 811367621,
+      "count" : 1,
+      "bundleID" : "org.pqrs.Karabiner-Elements.Settings"
+    },
+    "sys" : {
+      "lastPickedAt" : 813165573,
+      "count" : 5,
+      "bundleID" : "com.apple.systempreferences"
+    },
+    "kar" : {
+      "lastPickedAt" : 811367305,
+      "count" : 1,
+      "bundleID" : "org.pqrs.Karabiner-Elements.Settings"
+    },
+    "calc" : {
+      "lastPickedAt" : 811448458,
+      "count" : 1,
+      "bundleID" : "com.apple.calculator"
+    },
+    "cln" : {
+      "lastPickedAt" : 811791753,
+      "count" : 1,
+      "bundleID" : "com.lowtechguys.Cling"
+    },
+    "pit" : {
+      "lastPickedAt" : 811083805,
+      "count" : 1,
+      "bundleID" : "com.apple.printcenter"
+    },
+    "tera" : {
+      "lastPickedAt" : 814388095,
+      "count" : 1,
+      "bundleID" : "com.apple.Terminal"
+    },
+    "scr" : {
+      "lastPickedAt" : 814898145,
+      "count" : 18,
+      "bundleID" : "com.apple.ScreenSharing"
+    },
+    "yt" : {
+      "lastPickedAt" : 810151105,
+      "count" : 1,
+      "bundleID" : "com.yubico.yubioath"
+    },
+    "saf" : {
+      "lastPickedAt" : 810146962,
+      "count" : 3,
+      "bundleID" : "com.apple.Safari"
+    },
+    "ou" : {
+      "lastPickedAt" : 817746892,
+      "count" : 26,
+      "bundleID" : "com.microsoft.Outlook"
+    },
+    "tig" : {
+      "lastPickedAt" : 811703985,
+      "count" : 1,
+      "bundleID" : "com.tigervnc.tigervnc"
+    },
+    "ss" : {
+      "lastPickedAt" : 813074639,
+      "count" : 3,
+      "bundleID" : "com.apple.systempreferences"
+    },
+    "wire" : {
+      "lastPickedAt" : 813158510,
+      "count" : 10,
+      "bundleID" : "org.wireshark.Wireshark"
+    },
+    "exc" : {
+      "lastPickedAt" : 815518699,
+      "count" : 52,
+      "bundleID" : "com.microsoft.Excel"
+    },
+    "di" : {
+      "lastPickedAt" : 810835846,
+      "count" : 1,
+      "bundleID" : "com.apple.Dictionary"
+    },
+    "ghost" : {
+      "lastPickedAt" : 811801415,
+      "count" : 3,
+      "bundleID" : "com.mitchellh.ghostty"
+    },
+    "tex" : {
+      "lastPickedAt" : 811170158,
+      "count" : 2,
+      "bundleID" : "com.apple.TextEdit"
+    },
+    "syss" : {
+      "lastPickedAt" : 813072473,
+      "count" : 1,
+      "bundleID" : "com.apple.systempreferences"
+    },
+    "pas" : {
+      "lastPickedAt" : 814457067,
+      "count" : 1,
+      "bundleID" : "com.apple.Passwords"
+    },
+    "sett" : {
+      "lastPickedAt" : 817140008,
+      "count" : 2,
+      "bundleID" : "com.apple.systempreferences"
+    },
+    "cli" : {
+      "lastPickedAt" : 813247156,
+      "count" : 1,
+      "bundleID" : "com.lowtechguys.Cling"
+    },
+    "clin" : {
+      "lastPickedAt" : 813186043,
+      "count" : 1,
+      "bundleID" : "com.lowtechguys.Cling"
+    },
+    "ex" : {
+      "lastPickedAt" : 813162073,
+      "count" : 1,
+      "bundleID" : "com.microsoft.Excel"
+    },
+    "text" : {
+      "lastPickedAt" : 813163029,
+      "count" : 1,
+      "bundleID" : "com.apple.TextEdit"
+    },
+    "f" : {
+      "lastPickedAt" : 810155635,
+      "count" : 2,
+      "bundleID" : "com.apple.finder"
+    },
+    "out" : {
+      "lastPickedAt" : 817827862,
+      "count" : 195,
+      "bundleID" : "com.microsoft.Outlook"
+    },
+    "tt" : {
+      "lastPickedAt" : 810564495,
+      "count" : 1,
+      "bundleID" : "com.apple.TextEdit"
+    },
+    "ssh" : {
+      "lastPickedAt" : 813611459,
+      "count" : 1,
+      "bundleID" : "com.apple.ScreenSharing"
+    },
+    "ch" : {
+      "lastPickedAt" : 810827212,
+      "count" : 2,
+      "bundleID" : "com.google.Chrome"
+    },
+    "chr" : {
+      "lastPickedAt" : 816881024,
+      "count" : 10,
+      "bundleID" : "com.google.Chrome"
+    },
+    "ot" : {
+      "lastPickedAt" : 810244571,
+      "count" : 2,
+      "bundleID" : "com.microsoft.Outlook"
+    },
+    "al" : {
+      "lastPickedAt" : 813178771,
+      "count" : 1,
+      "bundleID" : "com.lwouis.alt-tab-macos"
+    },
+    "set" : {
+      "lastPickedAt" : 817140004,
+      "count" : 1,
+      "bundleID" : "com.sentinelone.extensions-wrapper"
+    },
+    "got" : {
+      "lastPickedAt" : 810567530,
+      "count" : 1,
+      "bundleID" : "com.mitchellh.ghostty"
+    },
+    "find" : {
+      "lastPickedAt" : 814934057,
+      "count" : 2,
+      "bundleID" : "com.apple.findmy"
+    },
+    "tea" : {
+      "lastPickedAt" : 817849789,
+      "count" : 347,
+      "bundleID" : "com.microsoft.teams2"
+    },
+    "te" : {
+      "lastPickedAt" : 817757296,
+      "count" : 13,
+      "bundleID" : "com.apple.TextEdit"
+    },
+    "pr" : {
+      "lastPickedAt" : 817744139,
+      "count" : 1,
+      "bundleID" : "com.apple.Preview"
+    },
+    "gh" : {
+      "lastPickedAt" : 817848952,
+      "count" : 101,
+      "bundleID" : "com.mitchellh.ghostty"
+    },
+    "wor" : {
+      "lastPickedAt" : 813171014,
+      "count" : 3,
+      "bundleID" : "com.microsoft.Word"
+    },
+    "ter" : {
+      "lastPickedAt" : 817079769,
+      "count" : 1,
+      "bundleID" : "com.apple.Terminal"
+    },
+    "txt" : {
+      "lastPickedAt" : 814213387,
+      "count" : 1,
+      "bundleID" : "com.apple.TextEdit"
+    },
+    "not" : {
+      "lastPickedAt" : 811170148,
+      "count" : 1,
+      "bundleID" : "com.apple.Notes"
+    },
+    "note" : {
+      "lastPickedAt" : 817314224,
+      "count" : 10,
+      "bundleID" : "com.apple.Notes"
+    },
+    "screa" : {
+      "lastPickedAt" : 817328545,
+      "count" : 8,
+      "bundleID" : "com.apple.ScreenSharing"
+    },
+    "power" : {
+      "lastPickedAt" : 817836929,
+      "count" : 7,
+      "bundleID" : "com.microsoft.Powerpoint"
+    },
+    "hammer" : {
+      "lastPickedAt" : 817828119,
+      "count" : 1,
+      "bundleID" : "org.hammerspoon.Hammerspoon"
+    },
+    "tr" : {
+      "lastPickedAt" : 810241200,
+      "count" : 1,
+      "bundleID" : "com.bigfix.TriggerClientUI"
+    },
+    "cling" : {
+      "lastPickedAt" : 813186084,
+      "count" : 10,
+      "bundleID" : "com.lowtechguys.Cling"
+    },
+    "cl" : {
+      "lastPickedAt" : 813186052,
+      "count" : 1,
+      "bundleID" : "com.lowtechguys.Cling"
+    },
+    "d" : {
+      "lastPickedAt" : 810146148,
+      "count" : 1,
+      "bundleID" : "com.druva.inSync"
+    },
+    "wo" : {
+      "lastPickedAt" : 813075151,
+      "count" : 1,
+      "bundleID" : "com.microsoft.Word"
+    },
+    "syste" : {
+      "lastPickedAt" : 817140029,
+      "count" : 2,
+      "bundleID" : "com.apple.systempreferences"
+    },
+    "ssc" : {
+      "lastPickedAt" : 816877319,
+      "count" : 1,
+      "bundleID" : "com.jamf.selfserviceplus"
+    },
+    "qfin" : {
+      "lastPickedAt" : 813072195,
+      "count" : 1,
+      "bundleID" : "qnap.com.qfinder"
+    }
+  },
+  "osdOnActiveSpaceOnly" : false,
+  "actionKey" : "equal",
+  "stageCloseAction" : 0,
+  "spaceMode" : 1,
+  "enableWindowMinimizeAndAssignKeys" : true,
+  "leftCommandCycleKey" : true,
+  "adaptiveFollowupGraceMs" : 150,
+  "windowSwitcherOSDDelay" : 0,
+  "ignoredKeys" : [
+
+  ],
+  "windowKeyAssignments" : [
+
+  ],
+  "lensRowCap" : 30,
+  "tabCycleInclude" : 3,
+  "terminalApp" : "",
+  "switcherScreenPlacement" : 1,
+  "currentSpaceShowsAssignedApps" : true,
+  "hideOnFocusTriggerKeys" : [
+    4,
+    0
+  ],
+  "hideKey" : "minus",
+  "enableStickySpaceSearch" : true,
+  "searchMatchMode" : "contains",
+  "enableHideAndActionKeys" : true,
+  "tabCycleScope" : "allWindows",
+  "minimizeOnlyFocusedWindowOnMinus" : true,
+  "exposeKey" : "period",
+  "windowTriggerKeys" : [
+    5
+  ],
+  "createMissingSpaces" : false,
+  "osdDisplay" : "activeWindow",
+  "commandTabPassThroughApps" : [
+    "codes.rambo.VirtualBuddy",
+    "com.apple.ScreenSharing"
+  ],
+  "stageAssignKey" : "equal",
+  "spaceNames" : {
+    "id:1" : "Coding",
+    "3D7AEB70-B4FF-4A71-A120-D7644C5ADC8D" : "Browser"
+  },
+  "windowCycleShowsTiles" : true,
+  "windowSwitcherPlacement" : 8,
+  "windowPatternGroups" : [
+
+  ],
+  "focusOnKeyUp" : false,
+  "currentSpaceShowsQueryMatches" : true,
+  "windowMinimizeKey" : "minus",
+  "hideOnlyFocusedAppOnMinus" : false,
+  "windowSwitcherMirrorAppPlacement" : false,
+  "searchOptionalPrefixes" : [
+    "google",
+    "microsoft",
+    "adobe",
+    "apple",
+    "amazon",
+    "affinity",
+    "jetbrains",
+    "nvidia",
+    "parallels",
+    "elgato",
+    "logitech",
+    "synology",
+    "wondershare",
+    "the",
+    "4k",
+    "8k",
+    "3d"
+  ],
+  "enableSelectionActionHotkeys" : true,
+  "stickyAppSwitcher" : false,
+  "alwaysHideOthers" : false,
+  "windowTitlePatterns" : [
+
+  ],
+  "enableHideOthersHotkey" : false,
+  "doubleTapGapMs" : 250,
+  "showStageSwitcher" : true
+}
